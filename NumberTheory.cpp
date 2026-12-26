@@ -108,7 +108,9 @@ int bexp(int a, int b, int M = 1e18) {
 
 void sieve(int n, vi &spf) {
     spf.resize(n + 1);
-    frange(i, 1, n) spf[i] = i;
+    for (int i = 1; i <= n; i++) {
+        spf[i] = i;
+    }
     for (int i = 2; i * i <= n; i++) {
         if (spf[i] == i) {
             for (int j = i * i; j <= n; j += i) {

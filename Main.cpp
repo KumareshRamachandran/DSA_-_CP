@@ -26,7 +26,7 @@ typedef       long long                 ll;
 typedef       unsigned long long        ull;
 typedef       long double               lld;
 
-#ifdef        LOCAL
+#ifdef        FILES
 #include      "debug.h"
 #else
 #define       debug(x)
@@ -41,13 +41,13 @@ void solve()
 
 signed main()
 {
-#ifdef LOCAL
-    freopen("i.txt", "r", stdin); freopen("o.txt", "w", stdout); freopen("e.txt", "w", stderr);
+#ifdef FILES
+    freopen("i.txt", "r", stdin), freopen("o.txt", "w", stdout), freopen("e.txt", "w", stderr);
 #endif
     auto begin = chrono::high_resolution_clock::now();
-    ios_base::sync_with_stdio(0); cin.tie(0); cout.tie(0);
+    ios_base::sync_with_stdio(0), cin.tie(0), cout.tie(0);
     int t = 1;
-    cin >> t; cin.ignore();
+    cin >> t, cin.ignore();
     while (t--) solve();
     auto end = chrono::high_resolution_clock::now();
     auto elapsed = chrono::duration_cast<chrono::nanoseconds>(end - begin);
